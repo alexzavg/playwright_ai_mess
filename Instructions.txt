@@ -1,0 +1,15 @@
+Your task is to:
+1. Setup Playwright project from scratch
+2. The project must test IKEA sitemap (base url is https://www.ikea.com/) so you must:
+    - collect all the pages from IKEA website
+    - create a test for each page which will check if the page is accessible (resource returns 200, treat it like a healthcheck)
+    - create a test for each page which will check page header elements visibility
+3. The project must be able to run in GitHub Actions
+4. Use Playwright's documentation & best practices to generate project structure (configs, utils, POM, etc.)
+5. Use available MCPs (Playwright, GitHub Actions, etc.) to perform investigation, data collection, tests running/debugging etc.
+6. Use any additional tools/libraries/npm packages to perform investigation, data collection, tests running/debugging etc.
+7. I expect the output of this task to have:
+    - GitHub Actions workflow file
+    - Playwright project structure with valid & working tests
+    - package.json file with clear commands to run the project, generate reports etc.
+    - README.md file with clear instructions on how to run the project, generate reports, run CI flow etc.

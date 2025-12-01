@@ -1,0 +1,41 @@
+{
+  "name": "ikea-sitemap-tests",
+  "version": "1.0.0",
+  "description": "Playwright test suite for IKEA website sitemap health checks and header visibility tests",
+  "scripts": {
+    "test": "playwright test",
+    "test:health": "playwright test --grep @health",
+    "test:header": "playwright test --grep @header",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "fetch:sitemap": "npx ts-node src/scripts/fetch-sitemap.ts",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.ts\""
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "ikea",
+    "sitemap",
+    "e2e"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "xml2js": "^0.6.2",
+    "@types/xml2js": "^0.4.14",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "prettier": "^3.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
